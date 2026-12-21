@@ -33,7 +33,7 @@ status = run(["--report", "data.log"])
 print(status)
 ```
 
-Exit status is 0 when every line passes, 1 when something needs attention, 2 on bad input.
+Exit status is 0 when every line passes, 1 when something needs attention, 4 on bad input.
 
 ## Edge cases it handles
 
